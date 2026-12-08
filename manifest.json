@@ -1,0 +1,21 @@
+[
+  {
+    "guid": "af7866df-a71e-4a60-a094-3d2f3035543b",
+    "name": "Jellyfin Resource Monitor",
+    "description": "Read-only resource monitoring for Jellyfin.",
+    "overview": "Displays CPU, RAM, network rates and optional disk read speed in Jellyfin Web.",
+    "imageUrl": "https://raw.githubusercontent.com/RI-Rafi/jellyfin_resources_monitor/main/assets/resource-monitor.png",
+    "owner": "RI-Rafi",
+    "category": "General",
+    "versions": [
+      {
+        "version": "1.0.0.8",
+        "changelog": "Add Auto, Mbps and MBps display options for network and disk throughput.",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://raw.githubusercontent.com/RI-Rafi/jellyfin_resources_monitor/main/packages/Jellyfin.Plugin.ResourceMonitor_1.0.0.8.zip",
+        "checksum": "89921802d8a1dd912e01ee212e48013c",
+        "timestamp": "2026-12-08T14:02:35Z"
+      }
+    ]
+  }
+]
