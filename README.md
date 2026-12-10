@@ -1,6 +1,6 @@
 # Jellyfin Resource Monitor
 
-Resource Monitor 1.0.0.8 is a third-party plugin for **Jellyfin Server 12.4**. It shows CPU, RAM, network activity, and optional disk read speed in the Jellyfin Web header. The widget runs in Jellyfin Web in a browser. GPU readings are currently unavailable.
+Resource Monitor 1.0.0.9 is a third-party plugin for **Jellyfin Server 12.4**. It shows CPU, RAM, network activity, and optional disk read speed in the Jellyfin Web header. The widget runs in Jellyfin Web in a browser. GPU readings are currently unavailable.
 
 ## Install through Jellyfin
 
@@ -12,7 +12,7 @@ Resource Monitor 1.0.0.8 is a third-party plugin for **Jellyfin Server 12.4**. I
    https://raw.githubusercontent.com/RI-Rafi/jellyfin_resources_monitor/main/manifest.json
    ```
 
-4. Go back to **Plugins → Available**, open **Jellyfin Resource Monitor**, and install **1.0.0.8**.
+4. Go back to **Plugins → Available**, open **Jellyfin Resource Monitor**, and install **1.0.0.9**.
 5. Restart Jellyfin. Open **Plugins → Installed → Jellyfin Resource Monitor → Settings** and check **Enable monitor** and **Enable top bar widget**. Return to the Jellyfin Web home page. Metrics are restricted to administrators by default.
 
 Enable **Disk read speed** under **Metrics** if you want it shown. Under **Appearance → Throughput units**, choose **Auto**, **Mbps**, or **MBps**, then save.
@@ -21,7 +21,7 @@ If the header is blank after an update, open **DevTools → Network** in Chrome 
 
 ## Downloads
 
-- [Installable plugin ZIP](packages/Jellyfin.Plugin.ResourceMonitor_1.0.0.8.zip)
-- [Source and build scripts for this version](source/Jellyfin.Plugin.ResourceMonitor_1.0.0.8-source.zip)
+- [Installable plugin ZIP](packages/Jellyfin.Plugin.ResourceMonitor_1.0.0.9.zip)
+- [Source and build scripts for this version](source/Jellyfin.Plugin.ResourceMonitor_1.0.0.9-source.zip)
 
 The plugin is licensed [GPL-3.0-only](LICENSE).

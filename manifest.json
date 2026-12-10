@@ -9,6 +9,14 @@
     "category": "General",
     "versions": [
       {
+        "version": "1.0.0.9",
+        "changelog": "Fix duplicated Windows network interface counters inflating download and upload rates.",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://raw.githubusercontent.com/RI-Rafi/jellyfin_resources_monitor/main/packages/Jellyfin.Plugin.ResourceMonitor_1.0.0.9.zip",
+        "checksum": "00d6848f6729e49e7a05a551ffc029d9",
+        "timestamp": "2026-12-10T08:33:12Z"
+      },
+      {
         "version": "1.0.0.8",
         "changelog": "Add Auto, Mbps and MBps display options for network and disk throughput.",
         "targetAbi": "12.4.0.0",
