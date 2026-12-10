@@ -3,11 +3,19 @@
     "guid": "af7866df-a71e-4a60-a094-3d2f3035543b",
     "name": "Jellyfin Resource Monitor",
     "description": "Read-only resource monitoring for Jellyfin.",
-    "overview": "Displays CPU, RAM, network rates and optional disk read speed in Jellyfin Web.",
+    "overview": "Displays server CPU, RAM, network activity, optional disk read speed, and Windows dedicated and integrated GPU utilization in Jellyfin Web.",
     "imageUrl": "https://raw.githubusercontent.com/RI-Rafi/jellyfin_resources_monitor/main/assets/resource-monitor.png",
     "owner": "RI-Rafi",
     "category": "General",
     "versions": [
+      {
+        "version": "1.0.1.0",
+        "changelog": "Add Windows dedicated and integrated GPU engine readings, with expandable 3D, video decoder and video encoder metrics.",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://raw.githubusercontent.com/RI-Rafi/jellyfin_resources_monitor/main/packages/Jellyfin.Plugin.ResourceMonitor_1.0.1.0.zip",
+        "checksum": "2f3aa069079687e915e2c1d30a6ce8fd",
+        "timestamp": "2026-12-10T09:21:57Z"
+      },
       {
         "version": "1.0.0.9",
         "changelog": "Fix duplicated Windows network interface counters inflating download and upload rates.",
