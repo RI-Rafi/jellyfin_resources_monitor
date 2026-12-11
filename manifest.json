@@ -9,6 +9,14 @@
     "category": "General",
     "versions": [
       {
+        "version": "1.0.1.2",
+        "changelog": "Read Windows CPU temperature through the bundled Libre Hardware Monitor library.",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://raw.githubusercontent.com/RI-Rafi/jellyfin_resources_monitor/main/packages/Jellyfin.Plugin.ResourceMonitor_1.0.1.2.zip",
+        "checksum": "64061ba69a7a5f066eae1c7a58011739",
+        "timestamp": "2026-12-11T18:10:31Z"
+      },
+      {
         "version": "1.0.1.1",
         "changelog": "Make Compact layout and Show icons work in the header and add CPU temperature.",
         "targetAbi": "12.4.0.0",
