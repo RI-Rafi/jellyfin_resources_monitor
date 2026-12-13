@@ -9,6 +9,14 @@
     "category": "General",
     "versions": [
       {
+        "version": "1.0.1.5",
+        "changelog": "Place Connection Speed first, close its panel on outside clicks, and remember its download display unit per device.",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://raw.githubusercontent.com/RI-Rafi/jellyfin_resources_monitor/main/packages/Jellyfin.Plugin.ResourceMonitor_1.0.1.5.zip",
+        "checksum": "7a99ec0895551be60a9415da49ea8d92",
+        "timestamp": "2026-12-13T06:08:18Z"
+      },
+      {
         "version": "1.0.1.4",
         "changelog": "Add opt-in Connection Speed to the Jellyfin Web top bar with per-device latency, download estimates, and test intervals.",
         "targetAbi": "12.4.0.0",
