@@ -9,6 +9,14 @@
     "category": "General",
     "versions": [
       {
+        "version": "1.0.1.3",
+        "changelog": "Fix Windows GPU adapter enumeration so refreshing GPU counters keeps the metrics endpoint available.",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://raw.githubusercontent.com/RI-Rafi/jellyfin_resources_monitor/main/packages/Jellyfin.Plugin.ResourceMonitor_1.0.1.3.zip",
+        "checksum": "9aff2decd798fa9fcbdce4c30881f96a",
+        "timestamp": "2026-12-13T05:07:31Z"
+      },
+      {
         "version": "1.0.1.2",
         "changelog": "Read Windows CPU temperature through the bundled Libre Hardware Monitor library.",
         "targetAbi": "12.4.0.0",

@@ -1,6 +1,6 @@
 # Jellyfin Resource Monitor
 
-Resource Monitor 1.0.1.2 is a third-party plugin for **Jellyfin Server 12.4**. It shows CPU, RAM, CPU temperature when available, network activity, and optional disk read speed in the Jellyfin Web header. The widget runs in Jellyfin Web in a browser. On Windows with a compatible WDDM driver, it also shows dedicated and integrated GPU utilization.
+Resource Monitor 1.0.1.3 is a third-party plugin for **Jellyfin Server 12.4**. It shows CPU, RAM, CPU temperature when available, network activity, and optional disk read speed in the Jellyfin Web header. The widget runs in Jellyfin Web in a browser. On Windows with a compatible WDDM driver, it also shows dedicated and integrated GPU utilization.
 
 ## Install through Jellyfin
 
@@ -12,8 +12,10 @@ Resource Monitor 1.0.1.2 is a third-party plugin for **Jellyfin Server 12.4**. I
    https://raw.githubusercontent.com/RI-Rafi/jellyfin_resources_monitor/main/manifest.json
    ```
 
-4. Go back to **Plugins → Available**, open **Jellyfin Resource Monitor**, and install **1.0.1.2**.
+4. Go back to **Plugins → Available**, open **Jellyfin Resource Monitor**, and install **1.0.1.3**.
 5. Restart Jellyfin. Open **Plugins → Installed → Jellyfin Resource Monitor → Settings** and check **Enable monitor** and **Enable top bar widget**. Return to the Jellyfin Web home page. Metrics are restricted to administrators by default.
+
+For updates, select the newer version in Jellyfin’s plugin catalog and restart the server once. Jellyfin installs each new version in its own folder and keeps your plugin settings.
 
 Enable **Disk read speed** under **Metrics** if you want it shown. Under **Appearance → Throughput units**, choose **Auto**, **Mbps**, or **MBps**, then save.
 
@@ -25,9 +27,13 @@ If the header is blank after an update, open **DevTools → Network** in Chrome 
 
 ## Downloads
 
-- [Installable plugin ZIP](packages/Jellyfin.Plugin.ResourceMonitor_1.0.1.2.zip)
-- [Source and build scripts for this version](source/Jellyfin.Plugin.ResourceMonitor_1.0.1.2-source.zip)
+- [Installable plugin ZIP](packages/Jellyfin.Plugin.ResourceMonitor_1.0.1.3.zip)
+- [Source and build scripts for this version](source/Jellyfin.Plugin.ResourceMonitor_1.0.1.3-source.zip)
 
 Click **GPU Utilization (Integrated)** in the header to expand its 3D, video decoder, and video encoder readings. Available engines depend on the graphics driver. Linux GPU readings remain unsupported.
 
 The plugin is licensed [GPL-3.0-only](LICENSE).
+
+## Preparing a release
+
+Bump the four-part project version, build the installable ZIP with the source package’s `scripts/package.sh`, and archive the matching source. From this catalog checkout on Linux or macOS, run `python3 scripts/add-release.py PACKAGE.zip SOURCE.zip "Release notes"`. The command checks the version and startup DLL list, copies both archives, and adds the package checksum to the catalog. Update the download links above and commit the catalog and both archives together.
