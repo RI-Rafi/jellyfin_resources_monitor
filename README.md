@@ -1,6 +1,6 @@
 # Jellyfin Resource Monitor
 
-Resource Monitor 1.0.1.3 is a third-party plugin for **Jellyfin Server 12.4**. It shows CPU, RAM, CPU temperature when available, network activity, and optional disk read speed in the Jellyfin Web header. The widget runs in Jellyfin Web in a browser. On Windows with a compatible WDDM driver, it also shows dedicated and integrated GPU utilization.
+Resource Monitor 1.0.1.4 is a third-party plugin for **Jellyfin Server 12.4**. It shows CPU, RAM, CPU temperature when available, network activity, and optional disk read speed in the Jellyfin Web header. The widget runs in Jellyfin Web in a browser. On Windows with a compatible WDDM driver, it also shows dedicated and integrated GPU utilization.
 
 ## Install through Jellyfin
 
@@ -12,7 +12,7 @@ Resource Monitor 1.0.1.3 is a third-party plugin for **Jellyfin Server 12.4**. I
    https://raw.githubusercontent.com/RI-Rafi/jellyfin_resources_monitor/main/manifest.json
    ```
 
-4. Go back to **Plugins → Available**, open **Jellyfin Resource Monitor**, and install **1.0.1.3**.
+4. Go back to **Plugins → Available**, open **Jellyfin Resource Monitor**, and install **1.0.1.4**.
 5. Restart Jellyfin. Open **Plugins → Installed → Jellyfin Resource Monitor → Settings** and check **Enable monitor** and **Enable top bar widget**. Return to the Jellyfin Web home page. Metrics are restricted to administrators by default.
 
 For updates, select the newer version in Jellyfin’s plugin catalog and restart the server once. Jellyfin installs each new version in its own folder and keeps your plugin settings.
@@ -25,10 +25,18 @@ Enable **Disk read speed** under **Metrics** if you want it shown. Under **Appea
 
 If the header is blank after an update, open **DevTools → Network** in Chrome or Edge, check **Disable cache**, and reload with DevTools open. Once the readings appear, uncheck **Disable cache** and close DevTools.
 
+## Connection Speed
+
+In the plugin’s **Metrics** settings, enable **Connection Speed** and save. On each device that displays the Jellyfin Web top bar, open **Connection Speed** and check **Show speed on this device**. Both switches default to off. The existing **Administrators only** setting also applies.
+
+**Latency** times the device’s normal settings request to Jellyfin in milliseconds, using the monitor refresh interval. **Download** estimates throughput to that device from a single uncached 256 KiB transfer, including request time. Open the reading to see the age of the last test. A small sample can underestimate sustained speed on fast or high-latency connections.
+
+The download interval is saved in this browser for this server. Choose 10 or 30 seconds, or 1, 2, 5, 10, or 30 minutes. The default is 5 minutes. Tests pause when the widget is out of view, the tab is hidden, or the client enters fullscreen. Clearing **Show speed on this device** stops this browser’s tests. Clearing the server setting blocks new downloads for everyone and removes the controls at the next settings refresh.
+
 ## Downloads
 
-- [Installable plugin ZIP](packages/Jellyfin.Plugin.ResourceMonitor_1.0.1.3.zip)
-- [Source and build scripts for this version](source/Jellyfin.Plugin.ResourceMonitor_1.0.1.3-source.zip)
+- [Installable plugin ZIP](packages/Jellyfin.Plugin.ResourceMonitor_1.0.1.4.zip)
+- [Source and build scripts for this version](source/Jellyfin.Plugin.ResourceMonitor_1.0.1.4-source.zip)
 
 Click **GPU Utilization (Integrated)** in the header to expand its 3D, video decoder, and video encoder readings. Available engines depend on the graphics driver. Linux GPU readings remain unsupported.
 
