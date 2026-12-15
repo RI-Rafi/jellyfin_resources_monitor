@@ -2,7 +2,7 @@
 
 Resource Monitor 1.0.1.5 is a third-party plugin for **Jellyfin Server 12.4**. It shows CPU, RAM, CPU temperature when available, network activity, and optional disk read speed in the Jellyfin Web header. The widget runs in Jellyfin Web in a browser. On Windows with a compatible WDDM driver, it also shows dedicated and integrated GPU utilization.
 
-## Install through Jellyfin
+## Install through Jellyfin and do a Hard Refresh(Ctrl+Shift+R) or Clear Cache
 
 1. Sign in to Jellyfin Web as an administrator.
 2. Open **Dashboard → Plugins → Manage Repositories**, then add a repository named **Jellyfin Resource Monitor**.
